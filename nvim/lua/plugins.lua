@@ -67,10 +67,8 @@ require('lazy').setup({
   'karb94/neoscroll.nvim',                          -- Scrolll animation
   'stevearc/conform.nvim',                          -- Formatter
   'junegunn/vim-easy-align',                        -- Aligner
-
-  -- NOTE: 0.12 temporary fix?
-  {'nvim-treesitter/nvim-treesitter', branch = "main"},                -- Better highlight
-  {'nvim-treesitter/nvim-treesitter-context'},
+  'nvim-treesitter/nvim-treesitter',                -- Better highlight
+  'nvim-treesitter/nvim-treesitter-context',        -- Show code context at the top (e.g. show function head when its not visible)
 
   { 'nvim-neo-tree/neo-tree.nvim',
     branch='v3.x',

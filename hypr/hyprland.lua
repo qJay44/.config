@@ -299,23 +299,6 @@ hl.window_rule({
   no_focus = true,
 })
 
--- Layer rules also return a handle.
--- local overlayLayerRule = hl.layer_rule({
---     name  = "no-anim-overlay",
---     match = { namespace = "^my-overlay$" },
---     no_anim = true,
--- })
--- overlayLayerRule:set_enabled(false)
-
--- Hyprland-run windowrule
-
--- hl.window_rule({
---   name  = "move-hyprland-run",
---   match = { class = "hyprland-run" },
---   move  = "20 monitor_h-120",
---   float = true,
--- })
-
 local windowRules = {
   {
     name = "chrome-ws-2",
@@ -376,8 +359,10 @@ local windowRules = {
 }
 
 local excludedClasses = {}
+local excludedTitles = {}
 for _, rule in ipairs(windowRules) do
   table.insert(excludedClasses, rule.match.class)
+  table.insert(excludedTitles, rule.match.title)
   hl.window_rule(rule)
 end
 
@@ -385,6 +370,7 @@ hl.window_rule({
   name = "fallback",
   match = {
     class = "negative:" .. table.concat(excludedClasses, "|"),
+    title = "negative:" .. table.concat(excludedTitles, "|"),
   },
   float = true,
   size = {1600, 900},
