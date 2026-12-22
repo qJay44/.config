@@ -33,7 +33,7 @@
             "\t$0",
             "}"
         ],
-        "description": "Simple for i loop"
+        "description": "Simple size_t for i loop"
     },
     "forjz": {
         "prefix": "forjz",
@@ -42,7 +42,7 @@
             "\t$0",
             "}"
         ],
-        "description": "Simple for j loop"
+        "description": "Simple size_t for j loop"
     },
     "forkz": {
         "prefix": "forkz",
@@ -51,7 +51,34 @@
             "\t$0",
             "}"
         ],
-        "description": "Simple for k loop"
+        "description": "Simple size_t for k loop"
+    },
+    "forui": {
+        "prefix": "forui",
+        "body": [
+            "for (u32 i = 0; i < ${1:length}; i++) {",
+            "\t$0",
+            "}"
+        ],
+        "description": "Simple u32 for i loop"
+    },
+    "foruj": {
+        "prefix": "foruj",
+        "body": [
+            "for (u32 j = 0; j < ${1:length}; j++) {",
+            "\t$0",
+            "}"
+        ],
+        "description": "Simple u32 for j loop"
+    },
+    "foruk": {
+        "prefix": "foruk",
+        "body": [
+            "for (u32 k = 0; k < ${1:length}; k++) {",
+            "\t$0",
+            "}"
+        ],
+        "description": "Simple u32 for k loop"
     },
     "forx": {
         "prefix": "forx",

@@ -301,6 +301,13 @@ hl.window_rule({
 
 local windowRules = {
   {
+    name = "kitty",
+    match = {
+      class = "kitty",
+    },
+    float = false,
+  },
+  {
     name = "chrome-ws-2",
     match = {
       class = "google-chrome",
@@ -355,6 +362,12 @@ local windowRules = {
     },
     stay_focused = false,
     no_initial_focus = true
+  },
+  {
+    name = "renderdoc",
+    match = {
+      class = "qrenderdoc"
+    },
   },
 }
 

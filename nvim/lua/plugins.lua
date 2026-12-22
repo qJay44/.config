@@ -69,6 +69,7 @@ require('lazy').setup({
   'junegunn/vim-easy-align',                        -- Aligner
   'nvim-treesitter/nvim-treesitter',                -- Better highlight
   'nvim-treesitter/nvim-treesitter-context',        -- Show code context at the top (e.g. show function head when its not visible)
+  { "chrisgrieser/nvim-spider", lazy = true },
 
   { 'nvim-neo-tree/neo-tree.nvim',
     branch='v3.x',

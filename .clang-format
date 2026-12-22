@@ -1,0 +1,37 @@
+# !!!!! ONLY FOR VISUAL SELECTION !!!!!
+
+BasedOnStyle: InheritParentConfig
+PointerAlignment: Left
+SortIncludes: true
+IncludeBlocks: Regroup
+IndentWidth: 2
+TabWidth: 2
+UseTab: Never
+ContinuationIndentWidth: 2
+
+# Binds the active filename string checks
+IncludeIsMainRegex: '([-_a-zA-Z0-9]+)$'
+
+IncludeCategories:
+  # 1. Main Implementation Header (Priority -1 -> Stays at the absolute top)
+  # Matches any local quote string that shares the exact name as the compiled file
+  - Regex:           '^"[^/]*\.h"'
+    Priority:        -1
+    SortPriority:    -1
+
+  # 2. System Headers (Priority 1 -> Placed in the middle, above custom project blocks)
+  - Regex:           '^<.*>'
+    Priority:        1
+    SortPriority:    1
+
+  # 3. Project-Local & Subfolder Headers (Priority 2 -> Placed at the very bottom)
+  - Regex:           '^".*"'
+    Priority:        2
+    SortPriority:    2
+
+FixNamespaceComments: true
+ShortNamespaceLines: 0
+BinPackParameters: false        # Places each parameter on its own line when wrapping
+BinPackArguments: false        # Places each parameter on its own line when wrapping
+AllowAllParametersOfDeclarationOnNextLine: true
+AlignAfterOpenBracket: AlwaysBreak

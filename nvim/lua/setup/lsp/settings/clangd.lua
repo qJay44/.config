@@ -6,7 +6,6 @@ return {
     "--clang-tidy",
     "--completion-style=detailed",
     "--function-arg-placeholders=1",
-    "--compile-commands-dir=./Build"
   },
 }
 

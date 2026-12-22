@@ -80,7 +80,7 @@ vim.opt.pumheight   = 7                  -- CMP max item count
 
 -- Other
 vim.o.guifont = "FiraCode Nerd Font:h12"
-vim.lsp.set_log_level("info")
+vim.lsp.set_log_level("error")
 
 --- Functions --------------------------
 

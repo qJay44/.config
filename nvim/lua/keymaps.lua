@@ -80,3 +80,15 @@ km("v", "<leader>ca", "<cmd>lua vim.lsp.buf.code_action()<CR>", opts)
 -- km("n", "<leader>q", "<cmd>lua vim.diagnostic.setloclist()<CR>", opts)
 --
 
+--- Spider -----------------------
+
+vim.keymap.set({ "n", "o", "x" }, "w" , "<cmd>lua require('spider').motion('w')<CR>")
+vim.keymap.set({ "n", "o", "x" }, "e" , "<cmd>lua require('spider').motion('e')<CR>")
+vim.keymap.set({ "n", "o", "x" }, "b" , "<cmd>lua require('spider').motion('b')<CR>")
+vim.keymap.set({ "n", "o", "x" }, "ge", "<cmd>lua require('spider').motion('ge')<CR>")
+vim.keymap.set("i", "<M-w>", "<C-g>u<C-o>d<cmd>lua require('spider').motion('b')<CR>")
+
+----------------------------------
+
+-- e.g. inTex -> a_Tex
+-- %s/\<in\([A-Z]\w*\)/a_\l\1/g
